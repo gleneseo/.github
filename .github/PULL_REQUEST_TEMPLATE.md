@@ -18,10 +18,14 @@
 
 ## Proof
 
-<!-- If this is a Node project, run `npm run build`. If it succeeds, run `npm run proof` and paste its output below. Omit this section otherwise. -->
+<!--
+- Node projects: run `npm run build`. If it succeeds, run `npm run proof` and paste its output below.
+- Projects with a `build.sh`: run `./build.sh`. If it succeeds, paste the proof at the end of its output below. If that output is hard to read, run `./proof.sh` separately and paste its output instead.
+- Otherwise, omit this section.
+-->
 
 ```
-<paste `npm run proof` output here>
+<paste the proof output here>
 ```
 
 ## Checklist
